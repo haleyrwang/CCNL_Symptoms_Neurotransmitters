@@ -1,0 +1,85 @@
+feature,Measure,Hemisphere,Region,loading,ci_lower,ci_upper,stable
+LLatVent,Subcortical volume,L,Lateral ventricle,0.2659,0.0413,0.4631,True
+RLatVent,Subcortical volume,R,Lateral ventricle,0.3166,0.0975,0.5054,True
+Lthal,Subcortical volume,L,Thalamus,-0.0774,-0.241,0.0936,False
+Rthal,Subcortical volume,R,Thalamus,-0.0916,-0.2554,0.0714,False
+Lcaud,Subcortical volume,L,Caudate,0.0579,-0.0941,0.2155,False
+Rcaud,Subcortical volume,R,Caudate,0.0472,-0.1017,0.2015,False
+Lput,Subcortical volume,L,Putamen,-0.0623,-0.2423,0.1294,False
+Rput,Subcortical volume,R,Putamen,-0.0234,-0.2059,0.1521,False
+Lpal,Subcortical volume,L,Pallidum,-0.0314,-0.2338,0.1794,False
+Rpal,Subcortical volume,R,Pallidum,-0.0491,-0.2385,0.1427,False
+Lhippo,Subcortical volume,L,Hippocampus,-0.0839,-0.2595,0.0988,False
+Rhippo,Subcortical volume,R,Hippocampus,-0.0567,-0.2293,0.1171,False
+Lamyg,Subcortical volume,L,Amygdala,-0.0228,-0.1854,0.142,False
+Ramyg,Subcortical volume,R,Amygdala,-0.0399,-0.2158,0.1363,False
+Laccumb,Subcortical volume,L,Nucleus accumbens,-0.1181,-0.2743,0.0437,False
+Raccumb,Subcortical volume,R,Nucleus accumbens,-0.206,-0.3943,-0.0058,True
+L_bankssts_thickavg,Cortical thickness,L,Banks of superior temporal sulcus,-0.0774,-0.2605,0.1188,False
+L_caudalanteriorcingulate_thickavg,Cortical thickness,L,Caudal anterior cingulate,-0.1341,-0.2907,0.0324,False
+L_caudalmiddlefrontal_thickavg,Cortical thickness,L,Caudal middle frontal,-0.0829,-0.2438,0.0826,False
+L_cuneus_thickavg,Cortical thickness,L,Cuneus,-0.164,-0.3155,0.0134,False
+L_entorhinal_thickavg,Cortical thickness,L,Entorhinal,-0.1546,-0.3159,0.0151,False
+L_fusiform_thickavg,Cortical thickness,L,Fusiform,-0.1433,-0.3115,0.0426,False
+L_inferiorparietal_thickavg,Cortical thickness,L,Inferior parietal,-0.1906,-0.3535,-0.0129,True
+L_inferiortemporal_thickavg,Cortical thickness,L,Inferior temporal,-0.1514,-0.3308,0.0392,False
+L_isthmuscingulate_thickavg,Cortical thickness,L,Isthmus cingulate,-0.2649,-0.44,-0.0646,True
+L_lateraloccipital_thickavg,Cortical thickness,L,Lateral occipital,-0.2503,-0.4062,-0.0745,True
+L_lateralorbitofrontal_thickavg,Cortical thickness,L,Lateral orbitofrontal,-0.178,-0.3481,0.0085,False
+L_lingual_thickavg,Cortical thickness,L,Lingual,-0.0515,-0.2333,0.1356,False
+L_medialorbitofrontal_thickavg,Cortical thickness,L,Medial orbitofrontal,-0.1902,-0.3699,0.0084,True
+L_middletemporal_thickavg,Cortical thickness,L,Middle temporal,-0.139,-0.3105,0.0399,False
+L_parahippocampal_thickavg,Cortical thickness,L,Parahippocampal,-0.0855,-0.2593,0.0889,False
+L_paracentral_thickavg,Cortical thickness,L,Paracentral,-0.2423,-0.4084,-0.0555,True
+L_parsopercularis_thickavg,Cortical thickness,L,Pars opercularis,-0.1824,-0.3533,0.0111,True
+L_parsorbitalis_thickavg,Cortical thickness,L,Pars orbitalis,-0.2393,-0.4002,-0.0683,True
+L_parstriangularis_thickavg,Cortical thickness,L,Pars triangularis,-0.2238,-0.3968,-0.0377,True
+L_pericalcarine_thickavg,Cortical thickness,L,Pericalcarine,-0.2015,-0.3506,-0.0455,True
+L_postcentral_thickavg,Cortical thickness,L,Postcentral,-0.2694,-0.4258,-0.0933,True
+L_posteriorcingulate_thickavg,Cortical thickness,L,Posterior cingulate,-0.1764,-0.3296,-0.0071,True
+L_precentral_thickavg,Cortical thickness,L,Precentral,-0.2253,-0.3786,-0.0643,True
+L_precuneus_thickavg,Cortical thickness,L,Precuneus,-0.1701,-0.3473,0.0197,False
+L_rostralanteriorcingulate_thickavg,Cortical thickness,L,Rostral anterior cingulate,-0.0758,-0.2342,0.0876,False
+L_rostralmiddlefrontal_thickavg,Cortical thickness,L,Rostral middle frontal,-0.2263,-0.3878,-0.0499,True
+L_superiorfrontal_thickavg,Cortical thickness,L,Superior frontal,-0.1835,-0.3625,0.0139,False
+L_superiorparietal_thickavg,Cortical thickness,L,Superior parietal,-0.203,-0.365,-0.0273,True
+L_superiortemporal_thickavg,Cortical thickness,L,Superior temporal,-0.2339,-0.4009,-0.0445,True
+L_supramarginal_thickavg,Cortical thickness,L,Supramarginal,-0.2463,-0.4209,-0.0487,True
+L_frontalpole_thickavg,Cortical thickness,L,Frontal pole,-0.098,-0.2902,0.1046,False
+L_temporalpole_thickavg,Cortical thickness,L,Temporal pole,-0.0127,-0.172,0.1436,False
+L_transversetemporal_thickavg,Cortical thickness,L,Transverse temporal,-0.2273,-0.3861,-0.0528,True
+L_insula_thickavg,Cortical thickness,L,Insula,-0.2066,-0.3804,-0.0164,True
+R_bankssts_thickavg,Cortical thickness,R,Banks of superior temporal sulcus,-0.0738,-0.2772,0.1471,False
+R_caudalanteriorcingulate_thickavg,Cortical thickness,R,Caudal anterior cingulate,-0.1865,-0.3574,0.0001,True
+R_caudalmiddlefrontal_thickavg,Cortical thickness,R,Caudal middle frontal,-0.0963,-0.2761,0.0988,False
+R_cuneus_thickavg,Cortical thickness,R,Cuneus,-0.1211,-0.2904,0.0675,False
+R_entorhinal_thickavg,Cortical thickness,R,Entorhinal,-0.1533,-0.2821,-0.0203,True
+R_fusiform_thickavg,Cortical thickness,R,Fusiform,-0.1016,-0.2765,0.0793,False
+R_inferiorparietal_thickavg,Cortical thickness,R,Inferior parietal,-0.1414,-0.3055,0.0381,False
+R_inferiortemporal_thickavg,Cortical thickness,R,Inferior temporal,-0.0955,-0.2652,0.0915,False
+R_isthmuscingulate_thickavg,Cortical thickness,R,Isthmus cingulate,-0.1281,-0.3185,0.0749,False
+R_lateraloccipital_thickavg,Cortical thickness,R,Lateral occipital,-0.1864,-0.3543,0.0004,True
+R_lateralorbitofrontal_thickavg,Cortical thickness,R,Lateral orbitofrontal,-0.1076,-0.2987,0.1076,False
+R_lingual_thickavg,Cortical thickness,R,Lingual,-0.1019,-0.263,0.0687,False
+R_medialorbitofrontal_thickavg,Cortical thickness,R,Medial orbitofrontal,-0.0571,-0.2427,0.1428,False
+R_middletemporal_thickavg,Cortical thickness,R,Middle temporal,-0.0951,-0.2772,0.0956,False
+R_parahippocampal_thickavg,Cortical thickness,R,Parahippocampal,-0.1442,-0.3007,0.0215,False
+R_paracentral_thickavg,Cortical thickness,R,Paracentral,-0.1432,-0.3112,0.0356,False
+R_parsopercularis_thickavg,Cortical thickness,R,Pars opercularis,-0.0717,-0.2749,0.1438,False
+R_parsorbitalis_thickavg,Cortical thickness,R,Pars orbitalis,-0.1086,-0.2638,0.0552,False
+R_parstriangularis_thickavg,Cortical thickness,R,Pars triangularis,-0.142,-0.333,0.0629,False
+R_pericalcarine_thickavg,Cortical thickness,R,Pericalcarine,-0.1021,-0.2779,0.0791,False
+R_postcentral_thickavg,Cortical thickness,R,Postcentral,-0.1999,-0.3732,-0.0058,True
+R_posteriorcingulate_thickavg,Cortical thickness,R,Posterior cingulate,-0.1892,-0.3579,0.0012,True
+R_precentral_thickavg,Cortical thickness,R,Precentral,-0.1446,-0.3012,0.0164,False
+R_precuneus_thickavg,Cortical thickness,R,Precuneus,-0.1407,-0.3189,0.0467,False
+R_rostralanteriorcingulate_thickavg,Cortical thickness,R,Rostral anterior cingulate,-0.1712,-0.3458,0.0145,False
+R_rostralmiddlefrontal_thickavg,Cortical thickness,R,Rostral middle frontal,-0.1467,-0.3196,0.047,False
+R_superiorfrontal_thickavg,Cortical thickness,R,Superior frontal,-0.1896,-0.3633,-0.002,True
+R_superiorparietal_thickavg,Cortical thickness,R,Superior parietal,-0.2251,-0.388,-0.0388,True
+R_superiortemporal_thickavg,Cortical thickness,R,Superior temporal,-0.1554,-0.3575,0.0665,False
+R_supramarginal_thickavg,Cortical thickness,R,Supramarginal,-0.1819,-0.3659,0.0285,False
+R_frontalpole_thickavg,Cortical thickness,R,Frontal pole,-0.0184,-0.2123,0.1756,False
+R_temporalpole_thickavg,Cortical thickness,R,Temporal pole,0.0417,-0.1366,0.208,False
+R_transversetemporal_thickavg,Cortical thickness,R,Transverse temporal,-0.1241,-0.309,0.0761,False
+R_insula_thickavg,Cortical thickness,R,Insula,-0.2722,-0.4247,-0.092,True
